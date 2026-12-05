@@ -18,7 +18,7 @@
     "leaflet": "^1.9.4",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^6.24.0",
+    "react-router-dom": "^7.18.7",
     "remotion": "^4.0.512",
     "stripe": "^14.0.0",
     "react-markdown": "^9.0.1"
